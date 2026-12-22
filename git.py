@@ -157,4 +157,3 @@ print(
 )
 
 # Pengembangan program deteksi data mahasiswa duplikat
-# Program selesai dikembangkan dan siap diuji
